@@ -1,0 +1,228 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		710000000000000000000001 /* AplicatiePlanDeSantier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 720000000000000000000001 /* AplicatiePlanDeSantier.swift */; };
+		710000000000000000000002 /* GalerieFotografii.swift in Sources */ = {isa = PBXBuildFile; fileRef = 720000000000000000000002 /* GalerieFotografii.swift */; };
+		710000000000000000000003 /* ClientAPIFotografii.swift in Sources */ = {isa = PBXBuildFile; fileRef = 720000000000000000000003 /* ClientAPIFotografii.swift */; };
+		710000000000000000000004 /* ImportFotografii.swift in Sources */ = {isa = PBXBuildFile; fileRef = 720000000000000000000004 /* ImportFotografii.swift */; };
+		710000000000000000000005 /* CapturaFotografie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 720000000000000000000007 /* CapturaFotografie.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		720000000000000000000001 /* AplicatiePlanDeSantier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AplicatiePlanDeSantier.swift; sourceTree = "<group>"; };
+		720000000000000000000002 /* GalerieFotografii.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalerieFotografii.swift; sourceTree = "<group>"; };
+		720000000000000000000003 /* ClientAPIFotografii.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientAPIFotografii.swift; sourceTree = "<group>"; };
+		720000000000000000000004 /* ImportFotografii.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportFotografii.swift; sourceTree = "<group>"; };
+		720000000000000000000005 /* ConfigurareAplicatie.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = ConfigurareAplicatie.plist; sourceTree = "<group>"; };
+		720000000000000000000006 /* PlanDeSantier.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PlanDeSantier.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		720000000000000000000007 /* CapturaFotografie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapturaFotografie.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		730000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		740000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				740000000000000000000002 /* PlanDeSantier */,
+				740000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		740000000000000000000002 /* PlanDeSantier */ = {
+			isa = PBXGroup;
+			children = (
+				720000000000000000000001 /* AplicatiePlanDeSantier.swift */,
+				720000000000000000000002 /* GalerieFotografii.swift */,
+				720000000000000000000003 /* ClientAPIFotografii.swift */,
+				720000000000000000000004 /* ImportFotografii.swift */,
+				720000000000000000000007 /* CapturaFotografie.swift */,
+				720000000000000000000005 /* ConfigurareAplicatie.plist */,
+			);
+			path = PlanDeSantier;
+			sourceTree = "<group>";
+		};
+		740000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				720000000000000000000006 /* PlanDeSantier.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		750000000000000000000002 /* PlanDeSantier */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 770000000000000000000002 /* Build configuration list for PBXNativeTarget "PlanDeSantier" */;
+			buildPhases = (
+				730000000000000000000001 /* Sources */,
+				730000000000000000000002 /* Frameworks */,
+				730000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PlanDeSantier;
+			productName = PlanDeSantier;
+			productReference = 720000000000000000000006 /* PlanDeSantier.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		750000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					750000000000000000000002 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 770000000000000000000001 /* Build configuration list for PBXProject "PlanDeSantier" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ro;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ro,
+				Base,
+			);
+			mainGroup = 740000000000000000000001;
+			productRefGroup = 740000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				750000000000000000000002 /* PlanDeSantier */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		730000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		730000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				710000000000000000000001 /* AplicatiePlanDeSantier.swift in Sources */,
+				710000000000000000000002 /* GalerieFotografii.swift in Sources */,
+				710000000000000000000003 /* ClientAPIFotografii.swift in Sources */,
+				710000000000000000000004 /* ImportFotografii.swift in Sources */,
+				710000000000000000000005 /* CapturaFotografie.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		760000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		760000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		760000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PlanDeSantier/ConfigurareAplicatie.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ro.plandesantier.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		760000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PlanDeSantier/ConfigurareAplicatie.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ro.plandesantier.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		770000000000000000000001 /* Build configuration list for PBXProject "PlanDeSantier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				760000000000000000000001 /* Debug */,
+				760000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		770000000000000000000002 /* Build configuration list for PBXNativeTarget "PlanDeSantier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				760000000000000000000003 /* Debug */,
+				760000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 750000000000000000000001 /* Project object */;
+}
